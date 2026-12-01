@@ -1,6 +1,6 @@
 # Final Report Summary
 
-*Aiara: Embryo of an Artificial Consciousness for River Health, an Investigative Experience for Students Mediated by Teachers in the Tietê Basin*
+*Aiara: A Preliminary Exploration Toward an Artificial Consciousness for River Health, a Teacher-Mediated Investigative Experience for Students in the Tietê Basin*
 
 Undergraduate Capstone Project (TCC) in Computer Science, Universidade Paulista, Campinas, 2026.
 
