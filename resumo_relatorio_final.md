@@ -1,6 +1,6 @@
 # Resumo relatório final
 
-*Aiara: Uma Exploração Preliminar Rumo a uma Consciência Artificial para a Saúde dos Rios, uma Experiência Investigativa para Estudantes Mediada por Professores na Bacia do Tietê*
+*Aiara: Ensaio de uma Consciência Artificial para a Saúde dos Rios, uma Experiência Investigativa para Estudantes Mediada por Professores na Bacia do Tietê*
 
 Trabalho de Conclusão de Curso (TCC) em Ciência da Computação, Universidade Paulista, Campinas, 2026.
 
